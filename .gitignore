@@ -1,0 +1,9 @@
+node_modules/
+.next/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+automation-4b14d-firebase-adminsdk-fbsvc-2095cf7ff3.json

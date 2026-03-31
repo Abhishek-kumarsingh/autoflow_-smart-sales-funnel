@@ -1,0 +1,67 @@
+{
+  "entities": {
+    "Lead": {
+      "title": "Lead",
+      "description": "A potential customer lead from the sales funnel.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "description": "The name of the lead." },
+        "email": { "type": "string", "format": "email", "description": "The email address of the lead." },
+        "phone": { "type": "string", "description": "The phone number of the lead." },
+        "budget": { "type": "string", "description": "The budget range of the lead." },
+        "city": { "type": "string", "description": "The city of the lead." },
+        "purpose": { "type": "string", "description": "The primary purpose for buying the car." },
+        "score": { "type": "number", "description": "The lead score (0-100)." },
+        "status": { "type": "string", "enum": ["Cold", "Warm", "Hot"], "description": "The lead status based on score." },
+        "dealerId": { "type": "string", "description": "The ID of the assigned dealer." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "The timestamp when the lead was created." }
+      },
+      "required": ["name", "email", "city", "score", "status", "createdAt"]
+    },
+    "Booking": {
+      "title": "Booking",
+      "description": "A test drive booking.",
+      "type": "object",
+      "properties": {
+        "leadId": { "type": "string", "description": "The ID of the lead who booked." },
+        "carModel": { "type": "string", "description": "The car model for the test drive." },
+        "date": { "type": "string", "format": "date", "description": "The date of the test drive." },
+        "time": { "type": "string", "description": "The time slot for the test drive." },
+        "status": { "type": "string", "enum": ["Pending", "Confirmed", "Completed", "Cancelled"], "description": "The status of the booking." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "The timestamp when the booking was created." }
+      },
+      "required": ["leadId", "carModel", "date", "time", "status", "createdAt"]
+    },
+    "Dealer": {
+      "title": "Dealer",
+      "description": "Information about an automobile dealer.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "description": "The name of the dealer." },
+        "city": { "type": "string", "description": "The city where the dealer is located." },
+        "address": { "type": "string", "description": "The physical address of the dealer." },
+        "phone": { "type": "string", "description": "The contact phone number of the dealer." }
+      },
+      "required": ["name", "city", "address"]
+    },
+    "Car": {
+      "title": "Car",
+      "description": "Information about a car model.",
+      "type": "object",
+      "properties": {
+        "model": { "type": "string", "description": "The model name of the car." },
+        "type": { "type": "string", "description": "The type of car (SUV, Sedan, etc.)." },
+        "price": { "type": "number", "description": "The starting price of the car." },
+        "description": { "type": "string", "description": "A brief description of the car." },
+        "image": { "type": "string", "description": "The URL of the car's image." }
+      },
+      "required": ["model", "type", "price", "image"]
+    }
+  },
+  "firestore": {
+    "/leads/{leadId}": { "schema": "Lead", "description": "Collection of customer leads." },
+    "/bookings/{bookingId}": { "schema": "Booking", "description": "Collection of test drive bookings." },
+    "/dealers/{dealerId}": { "schema": "Dealer", "description": "Collection of dealers." },
+    "/cars/{carId}": { "schema": "Car", "description": "Collection of car models." }
+  }
+}

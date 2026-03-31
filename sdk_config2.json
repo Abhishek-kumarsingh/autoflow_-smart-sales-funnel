@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "result": {
+    "fileName": "firebase-js-config.json",
+    "fileContents": "{\n  \"projectId\": \"automation-4b14d\",\n  \"appId\": \"1:861218930326:web:b69157c34cd2a751a10cb7\",\n  \"storageBucket\": \"automation-4b14d.firebasestorage.app\",\n  \"apiKey\": \"AIzaSyDKvR7VXik35Ir-ZigwHS4ZBfDNIXMWLGM\",\n  \"authDomain\": \"automation-4b14d.firebaseapp.com\",\n  \"messagingSenderId\": \"861218930326\",\n  \"measurementId\": \"G-CGMCD304EH\",\n  \"projectNumber\": \"861218930326\",\n  \"version\": \"2\"\n}",
+    "sdkConfig": {
+      "projectId": "automation-4b14d",
+      "appId": "1:861218930326:web:b69157c34cd2a751a10cb7",
+      "storageBucket": "automation-4b14d.firebasestorage.app",
+      "apiKey": "AIzaSyDKvR7VXik35Ir-ZigwHS4ZBfDNIXMWLGM",
+      "authDomain": "automation-4b14d.firebaseapp.com",
+      "messagingSenderId": "861218930326",
+      "measurementId": "G-CGMCD304EH",
+      "projectNumber": "861218930326",
+      "version": "2"
+    }
+  }
+}
